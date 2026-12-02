@@ -16,3 +16,35 @@ body {
     border-radius: 16px;
     background-color: #fff;
 }
+
+h1 {
+    margin: 0 0 4px;
+    font-size: 30px;
+    color: #4b2142;
+}
+
+.subtitle {
+    margin: 0 0 16px;
+    color: #777;
+    font-size: 15px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+input[type="text"].invalid {
+    border-color: #e63946;
+}
