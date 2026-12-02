@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salonul Aura</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="card">
+        <div id="form-box">
+            <h1>💇 Salonul Aura</h1>
+            <p class="subtitle">Programează-te la coafor</p>
+
+            <label for="nume">Nume</label>
+            <input type="text" id="nume">
+            <p class="error" id="eroare-nume">Numele trebuie să aibă cel puțin 3 litere</p>
+
+            <label for="telefon">Telefon</label>
+            <input type="text" id="telefon">
+            <p class="error" id="eroare-telefon">Telefonul are 9 cifre, de ex. 060123456</p>
+
+            <label for="ora">Ora dorită</label>
+            <input type="text" id="ora">
+            <p class="error" id="eroare-ora">Lucrăm între orele 9 și 19</p>
+
+            <div class="check">
+                <input type="checkbox" id="acord">
+                <label for="acord">Sunt de acord cu regulile</label>
+            </div>
+
+            <button type="button" id="buton">Programează-mă</button>
+        </div>
+
+        <div id="rezultat">
+            <h1>✨ Te așteptăm!</h1>
+            <p id="mesaj"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
