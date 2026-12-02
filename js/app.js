@@ -43,3 +43,30 @@ function arataEroare(camp, idEroare, valid) {
 function verificaNume() { return arataEroare(nume, "eroare-nume", numeValid()); }
 function verificaTelefon() { return arataEroare(telefon, "eroare-telefon", telefonValid()); }
 function verificaOra() { return arataEroare(ora, "eroare-ora", oraValida()); }
+
+acord.addEventListener("change", function () {
+    if (acord.checked) {
+        buton.classList.add("active");
+    } else {
+        buton.classList.remove("active");
+    }
+});
+
+buton.addEventListener("click", function () {
+    if (!acord.checked) return;
+
+    const a = verificaNume();
+    const b = verificaTelefon();
+    const c = verificaOra();
+
+    if (a && b && c) {
+        formBox.style.display = "none";
+        rezultat.style.display = "block";
+        mesaj.textContent = nume.value.trim() + ", te sunăm să confirmăm ora.";
+    }
+});
+
+// Bonus: verificare în timp real
+nume.addEventListener("input", verificaNume);
+telefon.addEventListener("input", verificaTelefon);
+ora.addEventListener("input", verificaOra);
