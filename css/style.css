@@ -48,3 +48,55 @@ input[type="text"] {
 input[type="text"].invalid {
     border-color: #e63946;
 }
+
+.error {
+    display: none;
+    margin: 4px 0 0;
+    color: #e63946;
+    font-size: 13px;
+}
+
+.error.visible {
+    display: block;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.check label {
+    margin: 0;
+    font-weight: normal;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ccc;
+    color: #fff;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    cursor: default;
+}
+
+button.active {
+    background-color: #d65db1;
+    cursor: pointer;
+}
+
+#rezultat {
+    display: none;
+    padding: 24px 0;
+    text-align: center;
+}
+
+#rezultat p {
+    margin: 12px 0 0;
+}
