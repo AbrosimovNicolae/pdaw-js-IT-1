@@ -27,3 +27,19 @@ function oraValida() {
     const n = parseInt(v);
     return String(n) === v && n >= 9 && n <= 19;
 }
+
+function arataEroare(camp, idEroare, valid) {
+    const eroare = document.getElementById(idEroare);
+    if (valid) {
+        camp.classList.remove("invalid");
+        eroare.classList.remove("visible");
+    } else {
+        camp.classList.add("invalid");
+        eroare.classList.add("visible");
+    }
+    return valid;
+}
+
+function verificaNume() { return arataEroare(nume, "eroare-nume", numeValid()); }
+function verificaTelefon() { return arataEroare(telefon, "eroare-telefon", telefonValid()); }
+function verificaOra() { return arataEroare(ora, "eroare-ora", oraValida()); }
